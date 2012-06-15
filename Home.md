@@ -1,4 +1,4 @@
-> Welcome to the BuildCraft wiki!
+Welcome to the BuildCraft wiki!
 
 ## Compiling and packaging Buildcraft
 1. Ensure that Apache Ant (found [here](http://ant.apache.org/)) is installed correctly on your system.
