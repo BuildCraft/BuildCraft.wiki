@@ -8,7 +8,8 @@
 5. Do the same thing with the current version of forge, renaming it to minecraftforge.zip.
 6. Your directory structure should look like this:
 
-### Dir
+***
+
     basedir
     \- mcp.zip
     \- minecraftforge.zip
