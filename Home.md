@@ -1,4 +1,4 @@
-### Welcome to Buildcraft on GitHub
+# Welcome to Buildcraft on GitHub
 
 ## Compiling and packaging Buildcraft
 1. Ensure that `Apache Ant` (found [here](http://ant.apache.org/)) is installed correctly on your system.
