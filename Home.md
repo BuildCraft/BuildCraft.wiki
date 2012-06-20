@@ -2,7 +2,7 @@ Welcome to the BuildCraft wiki!
 
 ## Compiling and packaging Buildcraft
 1. Ensure that `Apache Ant` (found [here](http://ant.apache.org/)) is installed correctly on your system.
- 1. Linux users will need the latest version of astyle installed as well.
+ * Linux users will need the latest version of astyle installed as well.
 1. Create a base directory for the build
 1. Clone the Buildcraft repository into `basedir/src/`
 1. Copy the minecraft bin dir and minecraft_server.jar into `basedir/jars/`
