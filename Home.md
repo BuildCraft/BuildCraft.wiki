@@ -4,17 +4,18 @@ Welcome to the BuildCraft wiki!
 1. Ensure that `Apache Ant` (found [here](http://ant.apache.org/)) is installed correctly on your system.
 2. Create a base directory for the build
 3. Clone the Buildcraft repository into basedir/src/
-4. Get a copy of the current version of MCP and put it in your base directory.
-5. Do the same thing with the current version of forge.
-7. Navigate to basedir/src in a shell and run `ant clean package` (this will take 2-5 minutes)
-8. The compiled and obfuscated jars will be in basedir/build/jar
+4. Navigate to basedir/src in a shell and run `ant clean package` (this will take 2-5 minutes)
+5. The compiled and obfuscated jars will be in basedir/build/dist
 
 Your directory structure should look like this:
 ***
 
     basedir
-    \- mcp*.zip
-    \- minecraftforge-src-*.zip
+    \- jars
+     |- minecraft_server.jar
+     \- bin
+      |- minecraft.jar
+      |- ...
     \- src
      |- buildcraft_client
      |- buildcraft_server
