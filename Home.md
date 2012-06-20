@@ -2,10 +2,11 @@ Welcome to the BuildCraft wiki!
 
 ## Compiling and packaging Buildcraft
 1. Ensure that `Apache Ant` (found [here](http://ant.apache.org/)) is installed correctly on your system.
-2. Create a base directory for the build
-3. Clone the Buildcraft repository into basedir/src/
-4. Navigate to basedir/src in a shell and run `ant clean package` (this will take 2-5 minutes)
-5. The compiled and obfuscated jars will be in basedir/build/dist
+1. Create a base directory for the build
+1. Clone the Buildcraft repository into `basedir/src/`
+1. Copy the minecraft bin dir and minecraft_server.jar into `basedir/jars/`
+1. Navigate to basedir/src in a shell and run `ant clean package` (this will take 2-5 minutes)
+1. The compiled and obfuscated jars will be in basedir/build/dist
 
 Your directory structure should look like this:
 ***
