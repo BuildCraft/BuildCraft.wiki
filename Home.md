@@ -1,6 +1,6 @@
-# Welcome to Buildcraft on GitHub
+## Welcome to Buildcraft on GitHub
 
-## Compiling and packaging Buildcraft
+### Compiling and packaging Buildcraft
 1. Ensure that `Apache Ant` (found [here](http://ant.apache.org/)) is installed correctly on your system.
  * Linux users will need the latest version of astyle installed as well.
 1. Create a base directory for the build
