@@ -1,3 +1,4 @@
+== What is a stack trace? ==
 This is a '''stack trace'''
  java.lang.NoSuchMethodError: buildcraft.api.transport.IPipeConnection.overridePipeConnection(Lbuildcraft/api/transport/IPipeTile$PipeType;Lnet/minecraftforge/common/ForgeDirection;)Lbuildcraft/api/transport/IPipeConnection$ConnectOverride;
         at buildcraft.transport.TileGenericPipe.canPipeConnect(TileGenericPipe.java:439)
@@ -32,3 +33,6 @@ Next up is
 This seemingly wall of text contains information on where the program was executing. In this case it was executing a method in ''canPipeConnect'' in the ''TileGenericPipe'' class. 
 This method was called from ''computeConnections'', also in the ''TileGenericPipe class. 
 That method was called from ''func_70316_g'', also in the ''TileGenericPipe'' class. You get the idea, but it will list everything all the way to the very first method that was called in the program.
+
+== What information can a player get from a stack trace? ==
+The most important piece of information a player can get from a stack trace is which mod '''may''' (this is not 100% accurate, but a good place to start) be the cause of a problem. A common approach for mod developers is to put all code in ''packages'' with a name starting with the mod author and/or name of mod. In the stack trace above, you'll see that everything related to buildcraft starts with ''buildcraft''. Further down it changes to ''net.minecraft'', that is the point where minecraft code is calling buildcraft code.
