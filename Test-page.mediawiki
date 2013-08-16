@@ -1,0 +1,34 @@
+This is a '''stack trace'''
+ java.lang.NoSuchMethodError: buildcraft.api.transport.IPipeConnection.overridePipeConnection(Lbuildcraft/api/transport/IPipeTile$PipeType;Lnet/minecraftforge/common/ForgeDirection;)Lbuildcraft/api/transport/IPipeConnection$ConnectOverride;
+        at buildcraft.transport.TileGenericPipe.canPipeConnect(TileGenericPipe.java:439)
+        at buildcraft.transport.TileGenericPipe.computeConnections(TileGenericPipe.java:469)
+        at buildcraft.transport.TileGenericPipe.func_70316_g(TileGenericPipe.java:167)
+        at net.minecraft.world.World.func_72939_s(World.java:2204)
+        at net.minecraft.world.WorldServer.func_72939_s(WorldServer.java:548)
+        at net.minecraft.server.MinecraftServer.func_71190_q(MinecraftServer.java:666)
+        at net.minecraft.server.dedicated.DedicatedServer.func_71190_q(DedicatedServer.java:275)
+        at net.minecraft.server.MinecraftServer.func_71217_p(MinecraftServer.java:585)
+        at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:482)
+        at net.minecraft.server.ThreadMinecraftServer.run(SourceFile:582)
+
+Without this information there virtually nothing a developer can do to fix an error. The stack trace contains much of the information needed find the cause of a problem.
+
+Let's take a look at it to see what information it contains
+  java.lang.NoSuchMethodError:
+This is the actual error that is occurring, the reason for the crash and usually the most important piece of information for the developer.
+
+Next up is 
+ at buildcraft.transport.TileGenericPipe.canPipeConnect(TileGenericPipe.java:439)
+ at buildcraft.transport.TileGenericPipe.computeConnections(TileGenericPipe.java:469)
+ at buildcraft.transport.TileGenericPipe.func_70316_g(TileGenericPipe.java:167)
+ at net.minecraft.world.World.func_72939_s(World.java:2204)
+ at net.minecraft.world.WorldServer.func_72939_s(WorldServer.java:548)
+ at net.minecraft.server.MinecraftServer.func_71190_q(MinecraftServer.java:666)
+ at net.minecraft.server.dedicated.DedicatedServer.func_71190_q(DedicatedServer.java:275)
+ at net.minecraft.server.MinecraftServer.func_71217_p(MinecraftServer.java:585)
+ at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:482)
+ at net.minecraft.server.ThreadMinecraftServer.run(SourceFile:582)
+
+This seemingly mess contains information on where the program was executing. In this case it was executing a method in ''canPipeConnect'' in the ''TileGenericPipe'' class. 
+This method was called from ''computeConnections'', also in the ''TileGenericPipe class. 
+That method was called from ''func_70316_g'', also in the ''TileGenericPipe'' class. You get the idea, but it will list everything all the way to the very first method that was called in the program.
