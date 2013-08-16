@@ -29,6 +29,6 @@ Next up is
  at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:482)
  at net.minecraft.server.ThreadMinecraftServer.run(SourceFile:582)
 
-This seemingly mess contains information on where the program was executing. In this case it was executing a method in ''canPipeConnect'' in the ''TileGenericPipe'' class. 
+This seemingly wall of text contains information on where the program was executing. In this case it was executing a method in ''canPipeConnect'' in the ''TileGenericPipe'' class. 
 This method was called from ''computeConnections'', also in the ''TileGenericPipe class. 
 That method was called from ''func_70316_g'', also in the ''TileGenericPipe'' class. You get the idea, but it will list everything all the way to the very first method that was called in the program.
