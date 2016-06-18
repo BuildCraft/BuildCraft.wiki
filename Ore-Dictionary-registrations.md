@@ -1,6 +1,9 @@
-# List of BuildCraft oredictionary additions
+# List of ore dictionary additions
 
-This list is for Minecraft 1.8.9, BuildCraft 7.2.7
+|  | Version |
+| ---|--- |
+| Minecraft | 1.8.9 |
+| BuildCraft | 7.2.7 |
 
 Registered by Core
 
