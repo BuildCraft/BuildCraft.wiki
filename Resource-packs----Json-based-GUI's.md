@@ -1,5 +1,3 @@
-// TODO!
-
 Element types:
 
  - Text
@@ -11,3 +9,9 @@ Element types:
       - "colour": The colour of the text, as an expression. (For example "colour": "0xFF_AA_33_00"). May be given as "color".
       - "centered": If true then the text will be centered on the x-axis relative to its position.
 
+  - Image
+    - Type: "buildcraftlib:drawable"
+    - Values:
+       - "area": The area (position and width and height) of where the image will be displayed.
+
+// REST TODO
