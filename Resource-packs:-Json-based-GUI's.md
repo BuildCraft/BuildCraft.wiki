@@ -12,6 +12,7 @@ Element types:
   - Image
     - Type: "buildcraftlib:drawable"
     - Values:
-       - "area": The area (position and width and height) of where the image will be displayed.
+       - "area": The area (position and width and height) of where the image will be displayed. Either as an array (first is the x position, second is y position, third is width, forth is height, e.g. "area": [4, 5, 2, 3]), or as two seperate arrays ("pos": [4, 5], "size": [ 2, 3 ]
+       - "source.sprite": The sprite to take the image from. 
 
 // REST TODO
